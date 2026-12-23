@@ -23,6 +23,6 @@ public class Car extends Vehicle {
     public void displayInfo() {
         super.displayInfo();
         System.out.println("Doors: " + doors);
-        System.out.println("Fuel type:" + fuelType);
+        System.out.println("Fuel type: " + fuelType);
     }
 }
